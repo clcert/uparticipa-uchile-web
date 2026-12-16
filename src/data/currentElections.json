@@ -1,92 +1,52 @@
 {
   "data": [
     {
-      "startTime": "2026/11/19 08:00",
-      "endTime": "2026/11/19 16:00",
-      "unit": "Facultad de Medicina",
-      "picture": "logos/logo-medicina.png",
+      "startTime": "2026/12/16 09:00",
+      "endTime": "2026/12/17 17:00",
+      "unit": "Facultad de Economía y Negocios",
+      "picture": "logos/logo-fen.png",
       "title": "",
-      "status_link": "https://psifos-participa.uchile.cl/psifos/api/public/election/eleccion-medicina-cirugiaoccidente-2026/get_status",
+      "status_link": "https://psifos-participa.uchile.cl/psifos/api/public/election/eleccion-fen-consejo-estud-2026/get_status",
       "message": "",
       "elections": [
         {
-          "groupName": "CONSEJOS DE DEPARTAMENTOS (REPRESENTANTES ACADÉMICOS/AS)",
+          "groupName": "INGRESO ESTUDIANTES",
           "electionsData": [
             {
-              "name": "ELECCIÓN DEPARTAMENTO DE CIRUGÍA OCCIDENTE",
-              "vote_link": "https://psifos-participa.uchile.cl/psifos/api/app/eleccion-medicina-cirugiaoccidente-2026/vote",
-              "info_link": "https://psifos-participa.uchile.cl/psifos/booth/eleccion-medicina-cirugiaoccidente-2026/public-info"
-            },
-            {
-              "name": "ELECCIÓN DEPARTAMENTO DE OTORRINOLARINGOLOGÍA",
-              "vote_link": "https://psifos-participa.uchile.cl/psifos/api/app/eleccion-medicina-otorrino-2026/vote",
-              "info_link": "https://psifos-participa.uchile.cl/psifos/booth/eleccion-medicina-otorrino-2026/public-info"
-            },
-            {
-              "name": "ELECCIÓN DEPARTAMENTO DE PSIQUIATRÍA Y SALUD MENTAL DE LA INFANCIA Y LA ADOLESCENCIA",
-              "vote_link": "https://psifos-participa.uchile.cl/psifos/api/app/eleccion-medicina-psiquiatria-2026/vote",
-              "info_link": "https://psifos-participa.uchile.cl/psifos/booth/eleccion-medicina-psiquiatria-2026/public-info"
+              "name": "ELECCIÓN REPRESENTANTES ESTUDIANTILES AL CONSEJO DE FACULTAD",
+              "vote_link": "https://psifos-participa.uchile.cl/psifos/api/app/eleccion-fen-consejo-estud-2026/vote",
+              "info_link": "https://psifos-participa.uchile.cl/psifos/booth/eleccion-fen-consejo-estud-2026/public-info"
             }
           ]
         },
         {
-          "groupName": "CONSEJOS DE ESCUELAS (REPRESENTANTES ESTUDIANTILES)",
+          "groupName": "INGRESO PERSONAL DE COLABORACIÓN",
           "electionsData": [
             {
-              "name": "ELECCIÓN CONSEJO DE ESCUELA DE ENFERMERÍA",
-              "vote_link": "https://psifos-participa.uchile.cl/psifos/api/app/eleccion-medicina-enfermeria-2026/vote",
-              "info_link": "https://psifos-participa.uchile.cl/psifos/booth/eleccion-medicina-enfermeria-2026/public-info"
-            },
-            {
-              "name": "ELECCIÓN CONSEJO DE ESCUELA DE FONOAUDIOLOGÍA",
-              "vote_link": "https://psifos-participa.uchile.cl/psifos/api/app/eleccion-medicina-fonoaudiologia-2026/vote",
-              "info_link": "https://psifos-participa.uchile.cl/psifos/booth/eleccion-medicina-fonoaudiologia-2026/public-info"
-            },
-            {
-              "name": "ELECCIÓN CONSEJO DE ESCUELA DE KINESIOLOGÍA",
-              "vote_link": "https://psifos-participa.uchile.cl/psifos/api/app/eleccion-medicina-kinesiologia-2026/vote",
-              "info_link": "https://psifos-participa.uchile.cl/psifos/booth/eleccion-medicina-kinesiologia-2026/public-info"
-            },
-            {
-              "name": "ELECCIÓN CONSEJO DE ESCUELA DE MEDICINA",
-              "vote_link": "https://psifos-participa.uchile.cl/psifos/api/app/eleccion-medicina-escuelamed-2026/vote",
-              "info_link": "https://psifos-participa.uchile.cl/psifos/booth/eleccion-medicina-escuelamed-2026/public-info"
-            },
-            {
-              "name": "ELECCIÓN CONSEJO DE ESCUELA DE TECNOLOGÍA MÉDICA",
-              "vote_link": "https://psifos-participa.uchile.cl/psifos/api/app/eleccion-medicina-tecnologiamed-2026/vote",
-              "info_link": "https://psifos-participa.uchile.cl/psifos/booth/eleccion-medicina-tecnologiamed-2026/public-info"
-            },
-            {
-              "name": "ELECCIÓN CONSEJO DE ESCUELA DE TERAPIA OCUPACIONAL",
-              "vote_link": "https://psifos-participa.uchile.cl/psifos/api/app/eleccion-medicina-terapiaocup-2026/vote",
-              "info_link": "https://psifos-participa.uchile.cl/psifos/booth/eleccion-medicina-terapiaocup-2026/public-info"
-            },
-            {
-              "name": "ELECCIÓN CONSEJO DE ESCUELA DE POSTGRADO",
-              "vote_link": "https://psifos-participa.uchile.cl/psifos/api/app/eleccion-medicina-postgrado-2026/vote",
-              "info_link": "https://psifos-participa.uchile.cl/psifos/booth/eleccion-medicina-postgrado-2026/public-info"
+              "name": "ELECCIÓN REPRESENTANTES DEL PERSONAL DE COLABORACIÓN AL CONSEJO DE FACULTAD",
+              "vote_link": "https://psifos-participa.uchile.cl/psifos/api/app/eleccion-fen-consejo-personal-2026/vote",
+              "info_link": "https://psifos-participa.uchile.cl/psifos/booth/eleccion-fen-consejo-personal-2026/public-info"
             }
           ]
         }
       ]
     },
     {
-      "startTime": "2026/11/19 00:00",
-      "endTime": "2026/11/20 17:00",
-      "unit": "Departamento de Ciencias de la Computación",
-      "picture": "logos/logo-cadcc.png",
+      "startTime": "2026/12/16 09:00",
+      "endTime": "2026/12/16 17:00",
+      "unit": "Facultad de Artes",
+      "picture": "logos/logo-artes.png",
       "title": "",
-      "status_link": "https://psifos-participa.uchile.cl/psifos/api/public/election/eleccion-cadcc-directiva-2026/get_status",
+      "status_link": "https://psifos-participa.uchile.cl/psifos/api/public/election/eleccion-artes-consejo-estud-2026/get_status",
       "message": "",
       "elections": [
         {
           "groupName": "",
           "electionsData": [
             {
-              "name": "ELECCIÓN DIRECTIVA CADCC 2026-2027",
-              "vote_link": "https://psifos-participa.uchile.cl/psifos/api/app/eleccion-cadcc-directiva-2026/vote",
-              "info_link": "https://psifos-participa.uchile.cl/psifos/booth/eleccion-cadcc-directiva-2026/public-info"
+              "name": "ELECCIÓN DE REPRESENTANTES ESTUDIANTILES AL CONSEJO DE ESCUELA DE PREGRADO",
+              "vote_link": "https://psifos-participa.uchile.cl/psifos/api/app/eleccion-artes-consejo-estud-2026/vote",
+              "info_link": "https://psifos-participa.uchile.cl/psifos/booth/eleccion-artes-consejo-estud-2026/public-info"
             }
           ]
         }
